@@ -43,6 +43,7 @@ for i in range(1, rows+1):
     print()
 ```    
 ## Sample Output
+
 <img width="596" height="668" alt="image" src="https://github.com/user-attachments/assets/a473ed59-0b23-4bf0-bafa-bd476fbccda9" />
 
 ## Result
